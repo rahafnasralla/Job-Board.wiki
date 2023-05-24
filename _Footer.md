@@ -28,5 +28,14 @@ In addition to these core features, we have created:
 ![344773210_3659489844269943_5405690496974570919_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/ecb12f4d-e6e5-4f97-86c9-2fe16baf104f)
 ![343768403_2331200547052004_2823435334748579227_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/02af6fe6-47a5-407a-84c8-afe8b2969a63)
 
+## The Requests
+note : 
+![343398864_468203492170322_408177107639154305_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/488c322c-75f4-4d31-8d2c-d5fba0821099)
+![343377963_784326976674345_2952408171215799212_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/4b2e01e9-cf1c-4848-9d1f-37a60d6b5645)
+The image below shows the "failed to authentication token" This is because the token has expired, because you can't log in for more than an hour, according to our code
+![343732972_934202404520239_4166320647144967609_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/0fdc4a16-56c3-4985-bf2c-54cde2226247)
+![343738809_904580510622300_7599800998277025810_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/eb155a93-633b-410a-b09d-1761987c878a)
+
+
 
 
