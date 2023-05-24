@@ -24,12 +24,13 @@ In addition to these core features, we have created:
 
 # API documentation :
 * [http://localhost:3000/api/jobs](http://localhost:3000/api/jobs?fbclid=IwAR0tKKpINY6_4GTdIBAZNXSisJpmXwmA-yPq7XLGPBwUHPXxKPvgdgOVQMc) : Shows all available jobs in detail
-* [http://localhost:3000/api/job/:id](http://localhost:3000/api/job/:id?fbclid=IwAR157BBmIUb_oNiDyXDuuX959arDAFMttpC9G6qhMSwj2a5m93zOyNf_C6E) : Shows job details with custom ID
-* [http://localhost:3000/api/jobtitle/:title](http://localhost:3000/api/jobtitle/:title?fbclid=IwAR1jJJ_d1zi6Dm1WiMTExdmrUGvoR9-_cbU4HESXXLPOgGT4WvPKuTy9J7s) : Shows details of all jobs that are in the specified location
-* [http://localhost:3000/api/companyjobs/:company](http://localhost:3000/api/companyjobs/:company?fbclid=IwAR3qszen-UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) : Shows companies and jobs for each company
+* [http://localhost:3000/api/job/:id](http://localhost:3000/api/job/:id?fbclid=IwAR157BBmIUb_oNiDyXDuuX959arDAFMttpC9G6qhMSwj2a5m93zOyNf_C6E) : Shows job details with given ID
+* [http://localhost:3000/api/jobtitle/:title](http://localhost:3000/api/jobtitle/:title?fbclid=IwAR1jJJ_d1zi6Dm1WiMTExdmrUGvoR9-_cbU4HESXXLPOgGT4WvPKuTy9J7s) : Shows details of all jobs with a given title
+* [http://localhost:3000/api/companyjobs/:company](http://localhost:3000/api/companyjobs/:company?fbclid=IwAR3qszen-UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) : Shows companies and their jobs
 * [http://localhost:3000/api/joblocation/:location](http://localhost:3000/api/joblocation/:location?fbclid=IwAR1TRS1GK_mRjLJsSelU-yMecOIz3QC6gE4o198ZjQGYUbNCJ4dgvuZa8Xg) : Displays jobs for each location
  * [http://localhost:3000/api/addjob](http://localhost:3000/api/addjob?fbclid=IwAR05SBzQIEPEvo8tkuNopW7DV8mlRg_KLNi97ip12drO-zmwmB7wxtqq9mI) : Business owners can add a job 
-* [http://localhost:3000/api/updatejob/:id](http://localhost:3000/api/updatejob/:id?fbclid=IwAR3qszen-UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) : Update on a post with a specific ID by the owners of the companies
+* [http://localhost:3000/api/updatejob/:id](http://localhost:3000/api/updatejob/:id?fbclid=IwAR3qszen-UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) :  Business owners can Update on a job with a specific ID 
+* [http://localhost:3000/api/deletejob/:id](http://localhost:3000/api/deletejob/:id?fbclid=IwAR16jN3IqOF1XsWTPu1kDWH6liEsEw8gxWXfHJstiIH7Sdr9uA5uzwcpvV4) : Business owners can Delete a job with a specific ID 
 
 # DataBase :
 ## Tables
