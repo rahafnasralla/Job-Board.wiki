@@ -7,4 +7,9 @@ The primary focus of this project is to develop a back-end job, which will allow
 1. MySQL
 2. multer: We will use it to upload files like cv 
 3. jsonwebtoken : We will use it for the authorization process
+# Usage and features:
+The main features of the API include:
+1. Job Listings: You will implement the ability to create, update, retrieve, and delete job listings. This feature enables employers and recruiters to post job opportunities on the platform.
+2. Job Search Functionality: Users will be able to search for job listings based on various criteria, such as keywords, location, job category, or company. Implementing efficient search algorithms will ensure that users can find relevant job opportunities quickly.
+3. Application Submission: The API will support the submission of job applications. Applicants will be able to apply for specific job listings by providing their relevant information and documents.
 
