@@ -22,13 +22,15 @@ In addition to these core features, we have created:
 
 6. Sign-out feature: after browsing, the user can log out.
 
+# API documentation :
+
 # DataBase :
 ## Tables
 ![344740201_1030101918366919_3860894290779279806_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/ec593830-eb5f-466e-9e44-d2b9381a522e)
 ![344773210_3659489844269943_5405690496974570919_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/ecb12f4d-e6e5-4f97-86c9-2fe16baf104f)
 ![343768403_2331200547052004_2823435334748579227_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/02af6fe6-47a5-407a-84c8-afe8b2969a63)
 
-# examples of the Requests that we made (testing):
+# Examples of the Requests that we made (testing):
 ![343398864_468203492170322_408177107639154305_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/488c322c-75f4-4d31-8d2c-d5fba0821099)
 ![343377963_784326976674345_2952408171215799212_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/4b2e01e9-cf1c-4848-9d1f-37a60d6b5645)
 
