@@ -13,5 +13,7 @@ The main features of the API include:
 2. Job Search Functionality: Users will be able to search for job listings based on various criteria, such as keywords, location, job category, or company. Implementing efficient search algorithms will ensure that users can find relevant job opportunities quickly.
 3. Application Submission: The API will support the submission of job applications. Applicants will be able to apply for specific job listings by providing their relevant information and documents.
 
-In addition to these basic features, we have created registration features: Before searching for a job through the platform, the user must first register on the platform by filling in the following information: username, password, phone, and email.
+In addition to these basic features, we have created
+4. registration features: Before searching for a job through the platform, the user must first register on the platform by filling in the following information: username, password, phone, and email.
+5. Log in features:
 
