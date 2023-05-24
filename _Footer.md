@@ -23,6 +23,10 @@ In addition to these core features, we have created:
 6. Sign-out feature: after browsing, the user can log out.
 
 # API documentation :
+* [http://localhost:3000/api/jobs](http://localhost:3000/api/jobs?fbclid=IwAR0tKKpINY6_4GTdIBAZNXSisJpmXwmA-yPq7XLGPBwUHPXxKPvgdgOVQMc) : Displays the available jobs in detail
+* [http://localhost:3000/api/job/:id](http://localhost:3000/api/job/:id?fbclid=IwAR157BBmIUb_oNiDyXDuuX959arDAFMttpC9G6qhMSwj2a5m93zOyNf_C6E) : Shows details of a particular job by id
+* [http://localhost:3000/api/companyjobs/:company](http://localhost:3000/api/companyjobs/:company?fbclid=IwAR3qszen UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) : Shows companies and jobs for each company
+
 
 # DataBase :
 ## Tables
@@ -38,7 +42,3 @@ Note: The image below shows the "failed to authentication token" This is because
 
 ![343732972_934202404520239_4166320647144967609_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/0fdc4a16-56c3-4985-bf2c-54cde2226247)
 ![343738809_904580510622300_7599800998277025810_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/eb155a93-633b-410a-b09d-1761987c878a)
-
-
-
-
