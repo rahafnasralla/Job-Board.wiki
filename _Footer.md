@@ -15,5 +15,6 @@ The main features of the API include:
 
 In addition to these basic features, we have created
 4. registration features: Before searching for a job through the platform, the user must first register on the platform by filling in the following information: username, password, phone, and email.
+
 5. Log in features:
 
