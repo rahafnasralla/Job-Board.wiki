@@ -1,9 +1,10 @@
 # Overview:
 The primary focus of this project is to develop a back-end job, which will allow users to interact with the job board platform through API calls, where employers can post jobs on the platform and this enables users to search for and apply for the right job through this platform.
-# Technologies And Packages :
+# Technologies 
 * SQL : backend language
 * Postman : will be used to interact with the API and to send requests, inspect responses, and validate the functionality of your API.
 * Node js 
+# Packages :
 1. MySQL
 2. multer: We will use it to upload files like cv 
 3. jsonwebtoken : We will use it for the authorization process
@@ -23,5 +24,6 @@ In addition to these core features, we have created:
 
 # DataBase :
 ## Tables
-![](https://drive.google.com/file/d/1doOUipiuCR3Mqci9oJavyTNzwxlF93dx/view?usp=drive_link)
+![table 1](https://drive.google.com/file/d/1doOUipiuCR3Mqci9oJavyTNzwxlF93dx/view?usp=drive_link)
+
 
