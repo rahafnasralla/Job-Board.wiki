@@ -24,6 +24,9 @@ In addition to these core features, we have created:
 
 # DataBase :
 ## Tables
-![table 1](https://drive.google.com/file/d/1doOUipiuCR3Mqci9oJavyTNzwxlF93dx/view?usp=drive_link)
+![344740201_1030101918366919_3860894290779279806_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/ec593830-eb5f-466e-9e44-d2b9381a522e)
+![344773210_3659489844269943_5405690496974570919_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/ecb12f4d-e6e5-4f97-86c9-2fe16baf104f)
+![343768403_2331200547052004_2823435334748579227_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/02af6fe6-47a5-407a-84c8-afe8b2969a63)
+
 
 
