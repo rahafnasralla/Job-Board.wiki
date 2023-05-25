@@ -31,6 +31,9 @@ In addition to these core features, we have created:
  * [http://localhost:3000/api/addjob](http://localhost:3000/api/addjob?fbclid=IwAR05SBzQIEPEvo8tkuNopW7DV8mlRg_KLNi97ip12drO-zmwmB7wxtqq9mI) : Business owners can add a job 
 * [http://localhost:3000/api/updatejob/:id](http://localhost:3000/api/updatejob/:id?fbclid=IwAR3qszen-UMPRUqft5FBCXAV2dGTaxxpZoIVmOTLC4qKJyWlNndicz3n2mc) :  Business owners can Update on a job with a specific ID 
 * [http://localhost:3000/api/deletejob/:id](http://localhost:3000/api/deletejob/:id?fbclid=IwAR16jN3IqOF1XsWTPu1kDWH6liEsEw8gxWXfHJstiIH7Sdr9uA5uzwcpvV4) : Business owners can Delete a job with a specific ID 
+* [http://localhost:3000/signin](http://localhost:3000/signin?fbclid=IwAR33bmdp-x4opIfRzSNZqqwG4W_WXHg0U7GOpaMDhbj8L1PasVl0gEE2gJA) : Users are allowed to sign in
+* [http://localhost:3000/signup](http://localhost:3000/signup?fbclid=IwAR2cQ4O9Fs9OhV23oZlsSerGRwXwoCF6UBkrCi6zuTc6BzVTgL0bsdOeeJM) :  Users are allowed to sign up 
+
 
 # DataBase :
 ## Tables
