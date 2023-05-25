@@ -47,5 +47,9 @@ In addition to these core features, we have created:
 
 Note: The image below shows the "failed to authentication token" This is because the token has expired, because you can't log in for more than an hour, according to our code
 
+#External API : 
+
+we used the companiesAPI https://www.thecompaniesapi.com/api/ to fetch companies data.
+
 ![343732972_934202404520239_4166320647144967609_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/290d0d3e-9f67-4607-b7db-f86e82cc79ed)
 ![343738809_904580510622300_7599800998277025810_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/a21d70e9-0e38-4a98-ab0c-af85309927d8)
