@@ -20,7 +20,6 @@ In addition to these core features, we have created:
 
 5. Login feature: To log in, the user must enter the username and password.
 
-6. Sign-out feature: after browsing, the user can log out.
 
 # API documentation :
 * [http://localhost:3000/api/jobs](http://localhost:3000/api/jobs?fbclid=IwAR0tKKpINY6_4GTdIBAZNXSisJpmXwmA-yPq7XLGPBwUHPXxKPvgdgOVQMc) : Shows all available jobs in detail
@@ -42,10 +41,10 @@ In addition to these core features, we have created:
 ![343768403_2331200547052004_2823435334748579227_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/02af6fe6-47a5-407a-84c8-afe8b2969a63)
 
 # Examples of the Requests that we made (testing):
-![343398864_468203492170322_408177107639154305_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/488c322c-75f4-4d31-8d2c-d5fba0821099)
-![343377963_784326976674345_2952408171215799212_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/4b2e01e9-cf1c-4848-9d1f-37a60d6b5645)
+![343398864_468203492170322_408177107639154305_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/b2160415-063b-48b4-93c2-edda64bda6f7)
+![343377963_784326976674345_2952408171215799212_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/4fe35500-2b00-40d6-9c5e-f3cfed5da9a1)
 
 Note: The image below shows the "failed to authentication token" This is because the token has expired, because you can't log in for more than an hour, according to our code
 
-![343732972_934202404520239_4166320647144967609_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/0fdc4a16-56c3-4985-bf2c-54cde2226247)
-![343738809_904580510622300_7599800998277025810_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/eb155a93-633b-410a-b09d-1761987c878
+![343732972_934202404520239_4166320647144967609_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/290d0d3e-9f67-4607-b7db-f86e82cc79ed)
+![343738809_904580510622300_7599800998277025810_n](https://github.com/rahafnasralla/Job-Board/assets/110351326/a21d70e9-0e38-4a98-ab0c-af85309927d8)
